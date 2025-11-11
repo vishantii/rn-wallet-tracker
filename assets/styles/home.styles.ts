@@ -253,6 +253,7 @@ export const styles = StyleSheet.create({
     alignItems: "center",
     marginBottom: 10,
     paddingBottom: 5,
+    paddingHorizontal: 20,
   },
   transactionsList: {
     flex: 1,
